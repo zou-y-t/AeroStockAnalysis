@@ -8,3 +8,6 @@
 /test
 /tests
 *.test.js
+
+# pdf
+*.pdf
