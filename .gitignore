@@ -1,0 +1,10 @@
+# vsc
+.vscode/
+
+# macOS
+.DS_Store
+
+# test
+/test
+/tests
+*.test.js
